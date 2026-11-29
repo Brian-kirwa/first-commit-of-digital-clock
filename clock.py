@@ -1,4 +1,5 @@
 from tkinter import *
+#import time
 from time import *
 def update():
     time_string=strftime("%H:%M:%S %p")
