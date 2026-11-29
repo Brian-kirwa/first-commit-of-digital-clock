@@ -1,4 +1,4 @@
-
+#import packages
 from tkinter import *
 from tkinter import font
 from time import strftime

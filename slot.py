@@ -1,4 +1,4 @@
-#python slot machine
+#slot machine using python
 import random
 
 def spin_row():
