@@ -14,7 +14,7 @@ def find_max(numbers):
         return None
 
     maximum=numbers[0]
-
+#loop through the list to find the maximum value
     for num in numbers:
         if num > maximum:
             maximum=num
