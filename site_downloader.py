@@ -5,7 +5,8 @@ Download a website (pages + CSS/JS/images) so it can be opened offline.
 Install:  pip install requests beautifulsoup4
 Usage:    python site_downloader.py https://www.w3schools.com/python/ --depth 1
 Then open: <output folder>/<domain>/.../index.html
-"""
+""
+#site downloader
 import argparse
 import hashlib
 import os
