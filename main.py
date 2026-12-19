@@ -1,5 +1,6 @@
 from tkinter import *
 from tkinter import colorchooser
+#tkinter gui function to choose color
 def click_me():
     color=colorchooser.askcolor()
     print(color)
