@@ -30,6 +30,7 @@ def read_names():
     return list(dict.fromkeys(names))
 
 
+
 def read_start_date():
     while True:
         s = input("\nStart date (day/month/year, e.g. 25/4/2026): ").strip()
