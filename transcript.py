@@ -283,6 +283,7 @@ def main():
     build_pdf(out, info, url, paragraphs, method, not args.no_timestamps)
     words = sum(len(t.split()) for _, t in paragraphs)
     print(f"\nDone! {words:,} words saved to:\n  {out}")
+    
 
 
 if __name__ == "__main__":
